@@ -1,0 +1,10 @@
+
+Hello! My name is Ashok K C, and I am currently pursuing a Bachelor of Science in Information Technology at Northern Kentucky University, where I maintain a strong GPA of 3.82. I am deeply passionate about technology and continuously seek opportunities to expand my knowledge and apply it in meaningful ways.
+
+I have diverse technical skills, including proficiency in Python, Java, JavaScript, MYSQL, C/C++, PHP, HTML, CSS, and Bootstrap, and am well-versed in utilizing tools such as VS Code, Eclipse, and various cloud platforms like AWS, Azure, and Google Cloud. My experience spans multiple areas of IT, including software development, database management, and cloud computing.
+
+During my time as a Full-Stack Web Developer at the Kentucky Center for Mathematics, I developed and managed interactive web content and enhanced the organization’s database efficiency. Additionally, I provided IT support and helped ensure user-friendly experiences across platforms. I have also served as a Research Assistant, where I collaborated on cloud computing projects and conducted experiments to optimize performance and scalability. My role as a Python Teaching Assistant further strengthened my ability to communicate complex concepts effectively and foster learning in a collaborative environment.
+
+My portfolio includes projects such as deploying cloud-optimized applications on Amazon ECS and creating DocView, a Python-based security script to monitor file modifications and protect networks against potential threats. Beyond academics, I am proud to be a Presidential Ambassador at NKU, demonstrating my commitment to community involvement and leadership.
+
+I am driven by a curiosity for innovation, a dedication to problem-solving, and a desire to contribute to the tech field with my diverse experiences and skills.
